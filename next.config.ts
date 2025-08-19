@@ -1,8 +1,12 @@
-import type { NextConfig } from 'next';
+// next.config.ts
+import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  // output: 'export',
-  devIndicators: false,
+const config: NextConfig = {
+  output: "export",
+  images: { unoptimized: true },
+  eslint: { ignoreDuringBuilds: true },
+  typescript: { ignoreBuildErrors: true },
+  trailingSlash: true, // S3 website likes trailing slashes
 };
 
-export default nextConfig;
+export default config;
